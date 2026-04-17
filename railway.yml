@@ -1,0 +1,7 @@
+build:
+  command: npm ci
+start: node server.js
+env:
+  NODE_ENV: production
+release:
+  command: npx sequelize-cli db:migrate
